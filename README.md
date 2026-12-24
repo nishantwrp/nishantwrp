@@ -24,11 +24,11 @@ I am Nishant Mittal, a passionate software engineer, open source enthusiast and 
 
 ### Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#230](https://github.com/nishantwrp/gsoc-organizations/pull/230) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
-2. 🎉 Merged PR [#229](https://github.com/nishantwrp/gsoc-organizations/pull/229) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
-3. 💪 Opened PR [#230](https://github.com/nishantwrp/gsoc-organizations/pull/230) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
-4. 💪 Opened PR [#229](https://github.com/nishantwrp/gsoc-organizations/pull/229) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
-5. 🔒 Closed issue [#161](https://github.com/nishantwrp/gsoc-organizations/issues/161) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
+1. 🎉 Merged PR [#3](https://github.com/nishantwrp/joplin-templates-assistant/pull/3) in [nishantwrp/joplin-templates-assistant](https://github.com/nishantwrp/joplin-templates-assistant)
+2. 🎉 Merged PR [#230](https://github.com/nishantwrp/gsoc-organizations/pull/230) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
+3. 🎉 Merged PR [#229](https://github.com/nishantwrp/gsoc-organizations/pull/229) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
+4. 💪 Opened PR [#230](https://github.com/nishantwrp/gsoc-organizations/pull/230) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
+5. 💪 Opened PR [#229](https://github.com/nishantwrp/gsoc-organizations/pull/229) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
 6. ✔️ Closed issue [#82](https://github.com/joplin/plugin-templates/issues/82) in [joplin/plugin-templates](https://github.com/joplin/plugin-templates)<br>
 7. ⬆️ Pushed undefined commit(s) to [joplin/plugin-templates](https://github.com/joplin/plugin-templates)<br>
 <!--END_SECTION:activity-->
