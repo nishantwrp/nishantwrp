@@ -24,11 +24,11 @@ I am Nishant Mittal, a passionate software engineer, open source enthusiast and 
 
 ### Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#234](https://github.com/nishantwrp/gsoc-organizations/pull/234#issuecomment-8070166897) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
-2. 🗣 Commented on [#232](https://github.com/nishantwrp/gsoc-organizations/issues/232#issuecomment-8038845806) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
-3. 🎉 Merged PR [#231](https://github.com/nishantwrp/gsoc-organizations/pull/231) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
-4. 💪 Opened PR [#231](https://github.com/nishantwrp/gsoc-organizations/pull/231) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
-5. 🎉 Merged PR [#3](https://github.com/nishantwrp/joplin-templates-assistant/pull/3) in [nishantwrp/joplin-templates-assistant](https://github.com/nishantwrp/joplin-templates-assistant)
+1. 🔒 Closed issue [#232](https://github.com/nishantwrp/gsoc-organizations/issues/232) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
+2. 🗣 Commented on [#232](https://github.com/nishantwrp/gsoc-organizations/issues/232#issuecomment-8093094791) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
+3. ❌ Closed PR [#234](https://github.com/nishantwrp/gsoc-organizations/pull/234) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
+4. 🗣 Commented on [#234](https://github.com/nishantwrp/gsoc-organizations/pull/234#issuecomment-8070166897) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
+5. 🗣 Commented on [#232](https://github.com/nishantwrp/gsoc-organizations/issues/232#issuecomment-8038845806) in [nishantwrp/gsoc-organizations](https://github.com/nishantwrp/gsoc-organizations)
 6. ✔️ Closed issue [#82](https://github.com/joplin/plugin-templates/issues/82) in [joplin/plugin-templates](https://github.com/joplin/plugin-templates)<br>
 7. ⬆️ Pushed undefined commit(s) to [joplin/plugin-templates](https://github.com/joplin/plugin-templates)<br>
 <!--END_SECTION:activity-->
